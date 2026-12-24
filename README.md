@@ -151,7 +151,7 @@ Game 1 · move 2 · **Black** to move · last: **exd5** by [@usamaeltmsah](https
   <summary>⚡ Recent GitHub activity</summary>
 
 <!--START_SECTION:activity-->
-1. ⬆️ Pushed 2 times to `main` in [usamaeltmsah/usamaeltmsah.github.io](https://github.com/usamaeltmsah/usamaeltmsah.github.io)
+1. ⬆️ Pushed to `main` in [usamaeltmsah/usamaeltmsah.github.io](https://github.com/usamaeltmsah/usamaeltmsah.github.io)
 <!--END_SECTION:activity-->
 
 </details>
